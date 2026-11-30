@@ -23,6 +23,7 @@ Maintainer (Primary Actor): The developer or council official who monitors the a
 OpenData Bristol Platform (Secondary/External Actor): External Municipal API service which provides Parks and Green Spaces data set.
 
 **Use Cases**
+
 | **UC1** | **Search & View Park Details** |
 | **Description** | Allows a user to locate parks via map browsing, GPS, or keyword search and inspect a park's facilities. Derived from US1. |
 | **Actors** | Resident / Citizen, Parent, Dog Owner, OpenData Bristol Platform |
@@ -70,7 +71,7 @@ OpenData Bristol Platform (Secondary/External Actor): External Municipal API ser
 ---
 
 | **UC4** | **Sync & Monitor Open Data Feed** |
-| :--- | :--- |
+
 | **Description** | Automated ingestion of park data from Bristol Open Data and system health monitoring by the Maintainer. Derived from US4. |
 | **Actors** | Maintainer, OpenData Bristol Platform |
 | **Assumptions** | **Pre-condition:** Valid API endpoint URL from OpenData Bristol.
