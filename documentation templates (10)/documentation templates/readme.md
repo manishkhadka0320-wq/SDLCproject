@@ -1,6 +1,6 @@
 # LocoVolt
 
-TODO: Brief outline of your project describing the dataset and a link to it.
+Bristol Green Spaces Finder.
 
 1. [Planning](docs/planning.md)
 2. [Requirements](docs/requirements.md)
